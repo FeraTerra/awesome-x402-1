@@ -21,7 +21,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## Live services
 
-- [Switch402](https://switch402.fly.dev) — pay-per-call utility API and worker marketplace over x402 on Base (USDC): ten deterministic routes around $0.0005/call, remote MCP at /mcp, OpenAPI at /openapi.json, agent docs at /llms.txt.
+- [Switch406](https://switch406.com) — pay-per-call utility API and worker marketplace over x402 on Base (USDC): ten deterministic routes around $0.0005/call, remote MCP at /mcp, OpenAPI at /openapi.json, agent docs at /llms.txt.
 
 ## Community repositories
 
